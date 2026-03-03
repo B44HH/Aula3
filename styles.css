@@ -1,0 +1,33 @@
+.box {
+    width: 100px;
+    height: 100px;
+    padding: 30px;
+    border: 4px solid rgb(0,0,128);
+    margin: 10px auto;
+    background-color: rgb(107, 146, 151);
+    text-align:center;
+    font-weight: bold; 
+}
+p {
+    color:black;
+    text-align:center;
+    text-decoration: underline;
+    line-height: 1.6;
+    background-color: rgb(107, 146, 151);
+}
+.hero {
+    background-image: url('https://wallpapers.com/images/hd/cristiano-ronaldo-pictures-wtvsca0a4v6h7v3c.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 1000px;  
+ }
+ .gradiente {
+    font-family: 'Raleway', sans-serif;
+    color: black;
+    margin: 40px auto;
+    padding: 15px;
+    width: 60%;
+    height: 80px;
+    background: linear-gradient(to right, rgb(0, 255, 123), rgb(0, 0, 0));
+}
